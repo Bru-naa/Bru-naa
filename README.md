@@ -38,5 +38,5 @@ Plataforma web institucional multi-escola (*Multi-Tenant*) com 5 perfis de acess
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruna_Braga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/bruna-patr%C3%ADcia-b5a4a32a7/](https://www.linkedin.com/in/bruna-braga-b5a4a32a7/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruna_Braga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruna-braga-b5a4a32a7/)
 [![Email](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bruna.szs.bg@gmail.com)
