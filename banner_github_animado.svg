@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="100%" height="100%" role="img" aria-label="Bruna Braga — Software Developer &amp; Quality Assurance (QA)">
+  <defs>
+    <!-- Deep charcoal-to-obsidian background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121317"/>
+      <stop offset="50%" stop-color="#0b0c0f"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+
+    <!-- Very subtle atmospheric mist along the background plexus -->
+    <radialGradient id="mistSoft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dbe2f0" stop-opacity="0.035"/>
+      <stop offset="60%" stop-color="#cfd6e6" stop-opacity="0.012"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft dimmed plexus vertex dot -->
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="28%" stop-color="#dce4f5" stop-opacity="0.38"/>
+      <stop offset="62%" stop-color="#dce4f5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft out-of-focus bokeh node -->
+    <radialGradient id="bokehNode" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#d8deeb" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft dark readability cushion behind center text -->
+    <radialGradient id="textVignette" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#07080a" stop-opacity="0.82"/>
+      <stop offset="68%" stop-color="#07080a" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#07080a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Gentle, eye-comfortable warm ambient glow around bulb (no harsh glare) -->
+    <radialGradient id="ambientHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffefc8" stop-opacity="0.18"/>
+      <stop offset="32%" stop-color="#f7da9e" stop-opacity="0.075"/>
+      <stop offset="65%" stop-color="#e8be74" stop-opacity="0.022"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft warm mid halo right around the glass -->
+    <radialGradient id="midHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff4db" stop-opacity="0.46"/>
+      <stop offset="42%" stop-color="#fae1ad" stop-opacity="0.20"/>
+      <stop offset="76%" stop-color="#e6be78" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm, soft cream-amber bulb glass gradient (easy on the eyes, not blinding white) -->
+    <radialGradient id="bulbCore" cx="50%" cy="52%" r="54%">
+      <stop offset="0%" stop-color="#fff9eb"/>
+      <stop offset="55%" stop-color="#fae8c3"/>
+      <stop offset="88%" stop-color="#ebd09c"/>
+      <stop offset="100%" stop-color="#cfa763"/>
+    </radialGradient>
+
+    <!-- Terracotta / copper socket gradient -->
+    <linearGradient id="socketGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#452215"/>
+      <stop offset="32%" stop-color="#8f4b31"/>
+      <stop offset="55%" stop-color="#a6593b"/>
+      <stop offset="85%" stop-color="#612f1d"/>
+      <stop offset="100%" stop-color="#33170d"/>
+    </linearGradient>
+
+    <!-- Warm brass collar -->
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#61451e"/>
+      <stop offset="45%" stop-color="#CFA461"/>
+      <stop offset="100%" stop-color="#523815"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .font-main {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    }
+
+    /* Smooth, cozy warm fade-in WITHOUT any flicker or strobe */
+    @keyframes bulbWarmUp {
+      0%   { opacity: 0.32; }
+      100% { opacity: 0.84; }
+    }
+
+    /* Very calm, subtle ambient warmth (opacity only, zero transform) */
+    @keyframes calmHalo {
+      0%, 100% { opacity: 0.90; }
+      50%      { opacity: 0.72; }
+    }
+
+    /* Discreet low-opacity background shimmer so lines never fight foreground */
+    @keyframes plexusSubtle {
+      0%, 100% { opacity: 0.30; }
+      50%      { opacity: 0.40; }
+    }
+
+    @keyframes starCalm {
+      0%, 100% { opacity: 0.25; }
+      50%      { opacity: 0.55; }
+    }
+
+    @keyframes smoothFade {
+      0%   { opacity: 0.25; }
+      100% { opacity: 1; }
+    }
+
+    .plexus-layer {
+      opacity: 0.34;
+      animation: plexusSubtle 9s ease-in-out infinite;
+    }
+
+    .stars-layer {
+      opacity: 0.38;
+      animation: starCalm 7s ease-in-out infinite;
+    }
+
+    .light-assembly {
+      opacity: 0.84;
+      animation: bulbWarmUp 2.4s ease-out both;
+    }
+
+    .halo-calm {
+      opacity: 0.85;
+      animation: calmHalo 7.5s ease-in-out 2.4s infinite;
+    }
+
+    .foreground-fade {
+      opacity: 1;
+      animation: smoothFade 1.6s ease-out both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .plexus-layer { animation: none !important; opacity: 0.34 !important; }
+      .stars-layer { animation: none !important; opacity: 0.38 !important; }
+      .light-assembly { animation: none !important; opacity: 0.84 !important; }
+      .halo-calm { animation: none !important; opacity: 0.84 !important; }
+      .foreground-fade { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <!-- Base Dark Charcoal Background -->
+  <rect width="1280" height="380" rx="10" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Atmospheric Mist -->
+  <ellipse cx="290" cy="235" rx="340" ry="85" fill="url(#mistSoft)"/>
+  <ellipse cx="890" cy="195" rx="370" ry="95" fill="url(#mistSoft)"/>
+
+  <!-- Low-Opacity Background Constellation / Plexus Layer (discreet watermark texture) -->
+  <g class="plexus-layer">
+    <!-- Far Depth-of-Field Mesh -->
+    <g stroke="#ffffff" stroke-width="0.65" stroke-opacity="0.14" fill="none">
+      <path d="M -10 215 L 95 202 L 195 248 L 305 292 L 420 278 L 545 315 L 675 268 L 785 305 L 905 246 L 1030 278 L 1165 224 L 1290 245"/>
+      <path d="M 95 202 L 175 186 L 285 232 L 420 278 L 520 228 L 675 268 L 815 212 L 905 246 L 1015 184 L 1165 224"/>
+    </g>
+
+    <!-- Soft Bokeh Nodes -->
+    <g>
+      <circle cx="95" cy="202" r="9" fill="url(#bokehNode)"/>
+      <circle cx="305" cy="292" r="11" fill="url(#bokehNode)"/>
+      <circle cx="545" cy="315" r="12" fill="url(#bokehNode)"/>
+      <circle cx="785" cy="305" r="11" fill="url(#bokehNode)"/>
+      <circle cx="905" cy="246" r="10" fill="url(#bokehNode)"/>
+      <circle cx="1165" cy="224" r="9" fill="url(#bokehNode)"/>
+    </g>
+
+    <!-- Primary Triangulated Wave -->
+    <g stroke="#dfe6f5" stroke-width="0.8" fill="none">
+      <path d="M -10 184 L 108 218 L 232 256 L 348 264 L 448 268 L 558 216 L 656 196 L 768 164 L 876 144 L 998 168 L 1138 142 L 1290 158"
+            stroke-opacity="0.38"/>
+      <path d="M -10 198 L 108 218 L 214 214 L 348 264 L 492 204 L 656 196 L 818 196 L 876 144 L 1054 138 L 1218 152 L 1290 136"
+            stroke-opacity="0.24"/>
+      <line x1="108" y1="218" x2="232" y2="256" stroke-opacity="0.28"/>
+      <line x1="214" y1="214" x2="232" y2="256" stroke-opacity="0.18"/>
+      <line x1="232" y1="256" x2="348" y2="264" stroke-opacity="0.32"/>
+      <line x1="348" y1="264" x2="492" y2="204" stroke-opacity="0.22"/>
+      <line x1="448" y1="268" x2="492" y2="204" stroke-opacity="0.24"/>
+      <line x1="448" y1="268" x2="558" y2="216" stroke-opacity="0.28"/>
+      <line x1="558" y1="216" x2="656" y2="196" stroke-opacity="0.24"/>
+      <line x1="656" y1="196" x2="768" y2="164" stroke-opacity="0.32"/>
+      <line x1="768" y1="164" x2="818" y2="196" stroke-opacity="0.28"/>
+      <line x1="768" y1="164" x2="876" y2="144" stroke-opacity="0.38"/>
+      <line x1="818" y1="196" x2="876" y2="144" stroke-opacity="0.28"/>
+      <line x1="876" y1="144" x2="998" y2="168" stroke-opacity="0.36"/>
+      <line x1="876" y1="144" x2="1054" y2="138" stroke-opacity="0.26"/>
+      <line x1="998" y1="168" x2="1054" y2="138" stroke-opacity="0.28"/>
+      <line x1="998" y1="168" x2="1138" y2="142" stroke-opacity="0.24"/>
+      <line x1="1054" y1="138" x2="1218" y2="152" stroke-opacity="0.26"/>
+    </g>
+
+    <!-- Vertex Nodes -->
+    <g>
+      <circle cx="108" cy="218" r="5.5" fill="url(#nodeGlow)"/>
+      <circle cx="232" cy="256" r="6" fill="url(#nodeGlow)"/>
+      <circle cx="348" cy="264" r="5.5" fill="url(#nodeGlow)"/>
+      <circle cx="448" cy="268" r="5.5" fill="url(#nodeGlow)"/>
+      <circle cx="768" cy="164" r="5.5" fill="url(#nodeGlow)"/>
+      <circle cx="818" cy="196" r="6" fill="url(#nodeGlow)"/>
+      <circle cx="876" cy="144" r="6.5" fill="url(#nodeGlow)"/>
+      <circle cx="998" cy="168" r="6" fill="url(#nodeGlow)"/>
+      <circle cx="1054" cy="138" r="5.5" fill="url(#nodeGlow)"/>
+      <circle cx="1218" cy="152" r="5" fill="url(#nodeGlow)"/>
+    </g>
+  </g>
+
+  <!-- Subtle Stardust Micro-Particles -->
+  <g fill="#e8eefc" class="stars-layer">
+    <circle cx="52" cy="168" r="1.0" opacity="0.5"/>
+    <circle cx="136" cy="154" r="1.3" opacity="0.6"/>
+    <circle cx="164" cy="226" r="1.0" opacity="0.45"/>
+    <circle cx="268" cy="198" r="1.3" opacity="0.55"/>
+    <circle cx="358" cy="210" r="1.4" opacity="0.6"/>
+    <circle cx="842" cy="176" r="1.3" opacity="0.6"/>
+    <circle cx="928" cy="182" r="1.4" opacity="0.65"/>
+    <circle cx="980" cy="216" r="1.2" opacity="0.5"/>
+    <circle cx="1032" cy="192" r="1.2" opacity="0.55"/>
+    <circle cx="1175" cy="182" r="1.1" opacity="0.5"/>
+    <circle cx="1236" cy="192" r="1.2" opacity="0.5"/>
+  </g>
+
+  <!-- Dark Readability Cushion Behind Center Typography & Tags -->
+  <ellipse cx="620" cy="196" rx="310" ry="108" fill="url(#textVignette)"/>
+
+  <!-- Base Unlit Bulb Glass Silhouette (x=1112) -->
+  <path d="M 1101 152 L 1123 152 C 1123 164, 1142 176, 1142 202 C 1142 219, 1129 233, 1112 233 C 1095 233, 1082 219, 1082 202 C 1082 176, 1101 164, 1101 152 Z"
+        fill="#1a1a1d" stroke="#2a2a2e" stroke-width="1"/>
+
+  <!-- Soft, Eye-Friendly Warm Lightbulb Layers (zero flicker, reduced glare) -->
+  <g class="light-assembly">
+    <g class="halo-calm">
+      <circle cx="1112" cy="202" r="210" fill="url(#ambientHalo)"/>
+      <circle cx="1112" cy="200" r="82" fill="url(#midHalo)"/>
+    </g>
+
+    <path d="M 1101 152 L 1123 152 C 1123 164, 1142 176, 1142 202 C 1142 219, 1129 233, 1112 233 C 1095 233, 1082 219, 1082 202 C 1082 176, 1101 164, 1101 152 Z"
+          fill="url(#bulbCore)"/>
+
+    <path d="M 1107 154 L 1105 194 Q 1112 204 1119 194 L 1117 154"
+          fill="none" stroke="#fffdf7" stroke-width="1.8" stroke-linecap="round" opacity="0.78"/>
+  </g>
+
+  <!-- Hanging Cord & Socket -->
+  <g>
+    <line x1="1112" y1="0" x2="1112" y2="112" stroke="#522e1d" stroke-width="4"/>
+    <line x1="1111" y1="0" x2="1111" y2="112" stroke="#824930" stroke-width="1.5"/>
+
+    <path d="M 1097 126 C 1097 107, 1127 107, 1127 126 Z" fill="url(#socketGrad)"/>
+    <rect x="1096" y="124" width="32" height="23" rx="2.5" fill="url(#socketGrad)"/>
+    <line x1="1096" y1="133" x2="1128" y2="133" stroke="#261008" stroke-width="1.5"/>
+    <rect x="1098" y="147" width="28" height="5.5" rx="1.5" fill="url(#brassGrad)"/>
+  </g>
+
+  <!-- Foreground Centered Stack (Explicit coordinates, ZERO CSS transform) -->
+  <g class="foreground-fade">
+    <text x="620" y="154" text-anchor="middle" class="font-main" fill="#ffffff" font-size="68" font-weight="700" letter-spacing="-1.2">
+      Bruna Braga
+    </text>
+
+    <text x="620" y="196" text-anchor="middle" class="font-main" fill="#b0b8c4" font-size="18.5" font-weight="400" letter-spacing="0.2">
+      Software Developer &amp; Quality Assurance (QA)
+    </text>
+
+    <!-- v1 Uniform Sleek Dark-Slate Pill Tags Centered Directly Below Name & Subtitle -->
+    <!-- PHP -->
+    <rect x="414.5" y="226" width="54" height="29" rx="14.5" fill="#161b22" fill-opacity="0.92" stroke="#353d4b" stroke-width="1.2"/>
+    <text x="441.5" y="244.8" text-anchor="middle" class="font-mono" fill="#d2d8e2" font-size="12.5" font-weight="500">PHP</text>
+
+    <!-- Laravel -->
+    <rect x="477.5" y="226" width="76" height="29" rx="14.5" fill="#161b22" fill-opacity="0.92" stroke="#353d4b" stroke-width="1.2"/>
+    <text x="515.5" y="244.8" text-anchor="middle" class="font-mono" fill="#d2d8e2" font-size="12.5" font-weight="500">Laravel</text>
+
+    <!-- Livewire -->
+    <rect x="562.5" y="226" width="82" height="29" rx="14.5" fill="#161b22" fill-opacity="0.92" stroke="#353d4b" stroke-width="1.2"/>
+    <text x="603.5" y="244.8" text-anchor="middle" class="font-mono" fill="#d2d8e2" font-size="12.5" font-weight="500">Livewire</text>
+
+    <!-- SQL -->
+    <rect x="653.5" y="226" width="54" height="29" rx="14.5" fill="#161b22" fill-opacity="0.92" stroke="#353d4b" stroke-width="1.2"/>
+    <text x="680.5" y="244.8" text-anchor="middle" class="font-mono" fill="#d2d8e2" font-size="12.5" font-weight="500">SQL</text>
+
+    <!-- QA -->
+    <rect x="716.5" y="226" width="48" height="29" rx="14.5" fill="#161b22" fill-opacity="0.92" stroke="#353d4b" stroke-width="1.2"/>
+    <text x="740.5" y="244.8" text-anchor="middle" class="font-mono" fill="#d2d8e2" font-size="12.5" font-weight="500">QA</text>
+
+    <!-- Git -->
+    <rect x="773.5" y="226" width="52" height="29" rx="14.5" fill="#161b22" fill-opacity="0.92" stroke="#353d4b" stroke-width="1.2"/>
+    <text x="799.5" y="244.8" text-anchor="middle" class="font-mono" fill="#d2d8e2" font-size="12.5" font-weight="500">Git</text>
+  </g>
+</svg>
