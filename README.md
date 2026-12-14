@@ -7,7 +7,7 @@ Profissional de tecnologia com formação técnica em **Desenvolvimento de Siste
 Gosto de construir aplicações bem estruturadas tanto quanto gosto de investigar falhas, revisar código, validar requisitos e garantir que o sistema funcione de ponta a ponta com segurança e performance.
 
 - 🎯 Aberta a oportunidades em **Desenvolvimento de Software** e **Quality Assurance (QA)** *(Estágio / Júnior)*
-- 🔍 Vivência prática em **Code Review, Auditoria Técnica, Documentação de Requisitos**, prevenção de falhas de concorrência e desenvolvimento com **PHP / Laravel**
+- 🔍 Vivência prática em **Testes, desenvolvimento, Documentação de Requisitos(Projeto Tcc-ava)**, prevenção de falhas de concorrência e desenvolvimento com **PHP / Laravel**
 
 ---
 
@@ -38,5 +38,5 @@ Plataforma web institucional multi-escola (*Multi-Tenant*) com 5 perfis de acess
 
 ### 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruna_Braga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruna-patr%C3%ADcia-b5a4a32a7/)
-[![Email](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL_AQUI@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruna_Braga-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/bruna-patr%C3%ADcia-b5a4a32a7/](https://www.linkedin.com/in/bruna-braga-b5a4a32a7/))
+[![Email](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bruna.szs.bg@gmail.com)
