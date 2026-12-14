@@ -1,8 +1,8 @@
-![Banner Bruna Braga](./banner_github_animado.svg)
+![Banner Bruna Braga](./banner_github_animado_.svg)
 
 ### Olá! Eu sou a Bruna Braga 👋
 
-Profissional de tecnologia com formação técnica em **Desenvolvimento de Sistemas**, atuando na interseção entre **Desenvolvimento de Software (Back-end / Full-Stack)** e **Qualidade de Software (QA)**.
+Profissional de tecnologia com formação técnica em **Desenvolvimento de Sistemas**, atuando na interseção entre **Desenvolvimento de Software** e **Qualidade de Software (QA)**.
 
 Gosto de construir aplicações bem estruturadas tanto quanto gosto de investigar falhas, revisar código, validar requisitos e garantir que o sistema funcione de ponta a ponta com segurança e performance.
 
